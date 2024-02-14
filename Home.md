@@ -17,9 +17,9 @@
 <img src="https://github.com/RhaxCity/CityPlan/assets/104366230/738733b0-4fec-4c00-877f-3f9062775255" width="25%" height="25%">
 
 Nací en Bogotá Colombia y tengo 20 años.
-Estudio ingeniería de sistemas, actualmente estoy cursando mi 6 semestre
+Estudio ingeniería de sistemas, actualmente estoy cursando mi 6to semestre.
 Me gusta en general el deporte pero practico especialmente tenis y mis hobbies son jugar video juegos o tocar guitarra
-No me gusta para nada leer y molesto mucho con la comida
+No me gusta para nada leer y molesto mucho con la comida.
 
 ### **Luis Fernando Lee Rodriguez**
 <img src="https://github.com/RhaxCity/CityPlan/assets/104366230/bdcc2395-b441-4582-b7a6-eb6db2f0e387" width="20%" height="20%">
