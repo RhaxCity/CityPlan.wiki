@@ -8,10 +8,9 @@
 
 ## _Integrantes:_
 ### **Sophia Aristizabal Florez**
-<img src="" width="20%" height="20%">
+<img src="https://github.com/RhaxCity/CityPlan/assets/104366230/110d75b3-ad46-40df-8bef-d3566bbd75be" width="20%" height="20%">
 
-
-
+Hola, me llamo Sophia Aristizábal y tengo 20 años. Hago doble programa con ingeniería de sistemas y economía. Me gusta practicar atletismo, escuchar música y leer. Tengo experiencia programando en java, c++, python, javascript, SQL y actualmente estoy aprendiendo kotlin y R.
 
 ### **Juan David Castillo Laverde**
 <img src="https://github.com/RhaxCity/CityPlan/assets/104366230/738733b0-4fec-4c00-877f-3f9062775255" width="25%" height="25%">
